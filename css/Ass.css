@@ -2,6 +2,7 @@ body {
   margin: 0;
   padding-left: 60px;
   padding-right: 60px;
+  box-sizing: border-box;
 }
 ul {
   list-style-type: none;
@@ -75,11 +76,30 @@ ul li a:hover {
   display: flex;
 }
 .article div {
-  background-color: white;
+  background-color: white;lling
   margin: 10px;
 }
 .footer {
   display: flex;
   background-color: hsl(233, 26%, 24%);
-  margin: 30px;
+  margin: 10px;
+  justify-content: space-between;
+  align-items: center;
+}
+.footer a {
+  display: block;
+  color: rgb(255, 255, 255);
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+.footer a:hover{
+  color: hsl(136, 64%, 51%);
+}
+.rights{
+  color: hsl(233, 8%, 62%);
+}
+.icons{
+  display: flex;
+  margin: 0;
 }
